@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steph Curry Fan Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0b1c2d;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1d428a, #ffc72c);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; font-weight: 700; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+
+    nav {
+      background: #000000;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #ffc72c;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      color: #ffc72c;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #13294b;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    .card h3 { color: #ffc72c; margin-bottom: 10px; }
+
+    footer {
+      background: #000000;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #cccccc;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #ffc72c;
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Stephen Curry</h1>
+    <p>The Greatest Shooter of All Time 🏀</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#career">Career</a>
+    <a href="#stats">Stats</a>
+    <a href="#legacy">Legacy</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Steph</h2>
+    <p>
+      Stephen Curry is an NBA superstar for the Golden State Warriors, known for revolutionizing basketball with his shooting range, handles, and off-ball movement.
+    </p>
+  </section>
+
+  <section id="career">
+    <h2>Career Highlights</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>NBA Championships</h3>
+        <p>4× NBA Champion with the Golden State Warriors.</p>
+      </div>
+      <div class="card">
+        <h3>MVP Awards</h3>
+        <p>2× NBA MVP (First-ever unanimous MVP).</p>
+      </div>
+      <div class="card">
+        <h3>All-Star</h3>
+        <p>Multiple-time NBA All-Star and Finals MVP.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2>Key Stats</h2>
+    <div class="cards">
+      <div class="card"><h3>3-Point Shooting</h3><p>NBA all-time leader in 3-pointers made.</p></div>
+      <div class="card"><h3>Scoring</h3><p>Elite efficiency with high-volume scoring.</p></div>
+      <div class="card"><h3>Playmaking</h3><p>Deadly passer and off-ball threat.</p></div>
+    </div>
+  </section>
+
+  <section id="legacy">
+    <h2>Legacy</h2>
+    <p>
+      Steph Curry changed how basketball is played worldwide, inspiring a new generation to shoot deeper, move smarter, and play with joy.
+    </p>
+    <a class="btn" href="#">Dub Nation Forever</a>
+  </section>
+
+  <footer>
+    <p>Fan-made website | Not affiliated with the NBA or Golden State Warriors</p>
+    <p>Made by Curry Jr. 💛💙</p>
+  </footer>
+
+</body>
+</html>
